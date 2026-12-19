@@ -830,17 +830,19 @@
           id: 'hisably',
           title: 'Hisably',
           category: 'Web & App',
-          status: 'Ongoing',
+          status: 'Completed',
           role: 'Founder & Product Developer',
-          summary: 'Developing a personal finance management website and Android application focused on clarity, simplicity, and smart tracking.',
+          summary: 'Built a personal finance management platform and Android application focused on clarity, simplicity, and smart tracking.',
           tools: ['AI Tools', 'Supabase', 'Flutter'],
           image: IMAGES[2],
-          links: [],
+          links: [
+            { label: 'Download Android App (APK)', url: 'https://drive.google.com/file/d/1vDo8Vs3BMCwMUP-67Ej4UI0tJj0-Imde/view?usp=drivesdk', icon: 'download' },
+          ],
         },
       ],
     };
 
-    const STORE_KEY = 'sayem_portfolio_v1';
+    const STORE_KEY = 'sayem_portfolio_v2';
     let appState = loadData();
     let skillFilter = 'All';
     let projectFilter = 'All';
